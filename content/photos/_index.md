@@ -5,7 +5,7 @@ template = "about.html"
 
 <h1>All About Me — Photos</h1>
 
-<p>Photos from Michael Chang's “All About Me” (Me in 5) slide deck, hosted here so they can be used in other presentations. Michael Chang | mchang@tubi.tv</p>
+<p>Photos from Michael Chang's “All About Me” (Me in 5) slide deck, hosted here so they can be used in other presentations.</p>
 
 <h2>Toronto now</h2>
 
@@ -14,9 +14,6 @@ template = "about.html"
 
 <p><img src="/images/me-in-5/***REMOVED***" alt="Joke USGS map renaming Lake Ontario as ***REMOVED***, with Canada above and the United States below" style="max-width: 800px; width: 100%; height: auto;" /></p>
 <p>The joke USGS “***REMOVED***” map of Lake Ontario. ***REMOVED***</p>
-
-<p><img src="/images/me-in-5/tubi-logo.png" alt="Tubi logo: purple tubi wordmark on a yellow rounded square" style="max-width: 200px; width: 100%; height: auto;" /></p>
-<p>Tubi logo.</p>
 
 <p><img src="/images/me-in-5/***REMOVED***" alt="Group selfie with Michael Chang and friends or colleagues in downtown Toronto" style="max-width: 800px; width: 100%; height: auto;" /></p>
 <p>Group selfie with friends and colleagues in downtown Toronto.</p>
