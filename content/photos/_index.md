@@ -12,12 +12,6 @@ template = "about.html"
 <p><img src="/images/me-in-5/toronto-cn-tower-selfie.jpg" alt="Michael Chang selfie in Toronto with the CN Tower, downtown towers, and a VIA train below" style="max-width: 800px; width: 100%; height: auto;" /></p>
 <p>Selfie in Toronto with the CN Tower, downtown towers, and a VIA train below.</p>
 
-<p><img src="/images/me-in-5/***REMOVED***" alt="Joke USGS map renaming Lake Ontario as ***REMOVED***, with Canada above and the United States below" style="max-width: 800px; width: 100%; height: auto;" /></p>
-<p>The joke USGS “***REMOVED***” map of Lake Ontario. ***REMOVED***</p>
-
-<p><img src="/images/me-in-5/***REMOVED***" alt="Group selfie with Michael Chang and friends or colleagues in downtown Toronto" style="max-width: 800px; width: 100%; height: auto;" /></p>
-<p>Group selfie with friends and colleagues in downtown Toronto.</p>
-
 <h2>Books and food</h2>
 
 <p><img src="/images/me-in-5/binging-with-babish.jpg" alt="Michael Chang at Book Passage holding Binging with Babish, with its author" style="max-width: 800px; width: 100%; height: auto;" /></p>
