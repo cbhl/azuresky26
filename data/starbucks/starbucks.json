@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 536,
-  "receipt_count": 956,
+  "history_count": 542,
+  "receipt_count": 962,
   "stars": {
-    "earned": 26220.2,
-    "redeemed": 25865.6,
+    "earned": 26357.5,
+    "redeemed": 26045.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 956,
+  "visit_count": 962,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,6 +716,10 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-11-10": 2,
+      "2026-11-12": 1,
+      "2026-11-14": 2,
+      "2026-11-15": 1,
       "2026-11-16": 2,
       "2026-11-17": 3,
       "2026-11-18": 1,
@@ -737,8 +741,8 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 705,
-    "total_events": 956
+    "total_days_active": 709,
+    "total_events": 962
   },
   "standalone": {
     "total": 195,
@@ -798,19 +802,19 @@
       "count": 42
     },
     {
-      "item": "Sugar Plum Cheese Danish Us",
-      "count": 32
+      "item": "Iced Green Tea",
+      "count": 33
     },
     {
-      "item": "Apple Spice Caramel Grande",
-      "count": 31
+      "item": "Sugar Plum Cheese Danish Us",
+      "count": 32
     }
   ],
   "top_stores": [
     {
       "name": "Bayview & Romfield",
       "storeNumber": "23280-204964",
-      "count": 145,
+      "count": 147,
       "type": "standalone"
     },
     {
@@ -822,7 +826,7 @@
     {
       "name": "Yonge & Finch",
       "storeNumber": "4717-102447",
-      "count": 82,
+      "count": 83,
       "type": "standalone"
     },
     {
@@ -914,7 +918,7 @@
       "region": "York Region",
       "lat": 43.83232,
       "lon": -79.40508,
-      "visits": 145
+      "visits": 147
     }
   ],
   "to_visit": [
@@ -4375,7 +4379,7 @@
         "lon": -79.38191,
         "standalone": true,
         "visited": true,
-        "visits": 5,
+        "visits": 7,
         "region": "Toronto"
       },
       {
@@ -4420,7 +4424,7 @@
         "lon": -79.41622,
         "standalone": true,
         "visited": true,
-        "visits": 82,
+        "visits": 83,
         "region": "Toronto"
       },
       {
@@ -4555,7 +4559,7 @@
         "lon": -79.40508,
         "standalone": true,
         "visited": true,
-        "visits": 145,
+        "visits": 147,
         "region": "York Region"
       },
       {
@@ -4735,7 +4739,7 @@
         "lon": -79.53866,
         "standalone": true,
         "visited": true,
-        "visits": 6,
+        "visits": 7,
         "region": "York Region"
       },
       {
@@ -4771,8 +4775,8 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1071,
-    "visit_days": 705,
+    "drink_count": 1078,
+    "visit_days": 709,
     "avg_mg_per_visit_day": 165,
     "days": {
       "2022-01-04": 90,
@@ -5409,6 +5413,10 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-11-10": 195,
+      "2026-11-12": 30,
+      "2026-11-14": 255,
+      "2026-11-15": 180,
       "2026-11-16": 360,
       "2026-11-17": 240,
       "2026-11-18": 195,
@@ -5684,8 +5692,8 @@
         0,
         0,
         0,
-        0,
-        990,
+        480,
+        1170,
         435,
         795,
         225,
@@ -5945,8 +5953,8 @@
         0,
         0,
         0,
-        0,
-        4,
+        3,
+        5,
         5,
         6,
         2,
@@ -5957,7 +5965,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 208,
+      "visit_days": 212,
       "mg_by_hour": [
         0,
         0,
@@ -5968,18 +5976,18 @@
         1540,
         635,
         1810,
-        3315,
+        3480,
         4630,
-        1400,
+        1430,
         2945,
         1475,
         2975,
-        2280,
+        2505,
         3530,
-        3135,
+        3195,
         2445,
         2395,
-        1490,
+        1670,
         150,
         0,
         0

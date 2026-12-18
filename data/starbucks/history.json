@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "activity_timezone": "America/Toronto",
-  "updated_at": "2026-12-18T15:38:03Z",
+  "updated_at": "2026-12-18T15:40:34Z",
   "sources": [
     "api_export",
     "browser_receipt",
@@ -42418,6 +42418,42 @@
     },
     {
       "observation_id": "browser_receipt:72316196",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:65787696",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:73698696",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:71560196",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:71827796",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:659327-2026-11-14-1525",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:65851796",
       "record_type": "browser_receipt",
       "source_kind": "browser_receipt",
       "status": "active"
@@ -86638,10 +86674,271 @@
       }
     },
     {
+      "visit_id": "evt_9dcf8c178ecebc63cc00",
+      "status": "active",
+      "occurred_at": "2026-11-10T14:19:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-10",
+      "local_second": "2026-11-10 09:19:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 14.72,
+      "store": {
+        "name_raw": "Yonge & Finch",
+        "name_key": "yonge and finch",
+        "catalog_store_number": "4717-102447",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Everything Croissant & Roasted Ham Sandwich",
+          "name_key": "everything croissant and roasted ham sandwich",
+          "quantity": null
+        },
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:65787696"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_280f997d13bc87792814",
+      "status": "active",
+      "occurred_at": "2026-11-10T22:13:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-10",
+      "local_second": "2026-11-10 17:13:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 4.69,
+      "store": {
+        "name_raw": "Union XP Go-West York Concours",
+        "name_key": "union xp go-west york concours",
+        "catalog_store_number": "23689-232644",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:73698696"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_7e7ba9e7eb461175e4f3",
+      "status": "active",
+      "occurred_at": "2026-11-12T22:16:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-12",
+      "local_second": "2026-11-12 17:16:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 5.19,
+      "store": {
+        "name_raw": "Union XP Go-West York Concours",
+        "name_key": "union xp go-west york concours",
+        "catalog_store_number": "23689-232644",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:71560196"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_e1073fde6ff0e94d9c3a",
+      "status": "active",
+      "occurred_at": "2026-11-14T16:56:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-14",
+      "local_second": "2026-11-14 11:56:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 3.26,
+      "store": {
+        "name_raw": "Vaughan Mills - Entry 2 Food C",
+        "name_key": "vaughan mills - entry 2 food court",
+        "catalog_store_number": "4612-220385",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:71827796"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_7a373ff4bae0c02a7738",
+      "status": "active",
+      "occurred_at": "2026-11-14T20:25:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-14",
+      "local_second": "2026-11-14 15:25:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 9.27,
+      "store": {
+        "name_raw": "Bayview & Romfield",
+        "name_key": "bayview and romfield",
+        "catalog_store_number": "23280-204964",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Caffè Americano",
+          "name_key": "caffè americano",
+          "quantity": null
+        },
+        {
+          "name": "Cinnamon Coffee Cake",
+          "name_key": "cinnamon coffee cake",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:659327-2026-11-14-1525"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_14f6911848fc48ff4385",
+      "status": "active",
+      "occurred_at": "2026-11-16T01:10:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-15",
+      "local_second": "2026-11-15 20:10:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 6.1,
+      "store": {
+        "name_raw": "Bayview & Romfield",
+        "name_key": "bayview and romfield",
+        "catalog_store_number": "23280-204964",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Espresso",
+          "name_key": "iced espresso",
+          "quantity": null
+        },
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:65851796"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
       "visit_id": "evt_965699b890cd9d6a1f47",
       "status": "active",
       "occurred_at": "2026-11-16T13:56:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-16",
       "local_second": "2026-11-16 08:56:00",
@@ -86650,7 +86947,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 11.72,
       "store": {
         "name_raw": "Yonge & Finch",
         "name_key": "yonge and finch",
@@ -86681,13 +86977,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 11.72
     },
     {
       "visit_id": "evt_65fb5a141708ca530768",
       "status": "active",
       "occurred_at": "2026-11-16T21:57:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-16",
       "local_second": "2026-11-16 16:57:00",
@@ -86696,7 +86993,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 9.94,
       "store": {
         "name_raw": "Bayview & Romfield",
         "name_key": "bayview and romfield",
@@ -86727,13 +87023,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 9.94
     },
     {
       "visit_id": "evt_4a68ca5ca14ded699e99",
       "status": "active",
       "occurred_at": "2026-11-17T14:20:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-17",
       "local_second": "2026-11-17 09:20:00",
@@ -86742,7 +87039,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 16.75,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86773,13 +87069,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 16.75
     },
     {
       "visit_id": "evt_b8223ea097e31210e892",
       "status": "active",
       "occurred_at": "2026-11-17T14:40:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-17",
       "local_second": "2026-11-17 09:40:00",
@@ -86788,7 +87085,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 16.53,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86819,13 +87115,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 16.53
     },
     {
       "visit_id": "evt_a829842cf336a2492a3a",
       "status": "active",
       "occurred_at": "2026-11-17T22:12:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-17",
       "local_second": "2026-11-17 17:12:00",
@@ -86834,7 +87131,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 4.69,
       "store": {
         "name_raw": "Union XP Go-West York Concours",
         "name_key": "union xp go-west york concours",
@@ -86860,13 +87156,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 4.69
     },
     {
       "visit_id": "evt_fd154ad1f3355e378010",
       "status": "active",
       "occurred_at": "2026-11-18T20:39:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-18",
       "local_second": "2026-11-18 15:39:00",
@@ -86875,7 +87172,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 9.94,
       "store": {
         "name_raw": "Yonge St & Hwy 7",
         "name_key": "yonge st and hwy 7",
@@ -86906,13 +87202,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 9.94
     },
     {
       "visit_id": "evt_e53972bd6c2c0c92818d",
       "status": "active",
       "occurred_at": "2026-11-19T14:10:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-19",
       "local_second": "2026-11-19 09:10:00",
@@ -86921,7 +87218,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 16.98,
       "store": {
         "name_raw": "Yonge & Finch",
         "name_key": "yonge and finch",
@@ -86952,13 +87248,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 16.98
     },
     {
       "visit_id": "evt_d1f9e29a9594ecc73707",
       "status": "active",
       "occurred_at": "2026-11-19T22:00:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-19",
       "local_second": "2026-11-19 17:00:00",
@@ -86967,7 +87264,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 4.69,
       "store": {
         "name_raw": "Union XP Go-West York Concours",
         "name_key": "union xp go-west york concours",
@@ -86993,7 +87289,8 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 4.69
     },
     {
       "visit_id": "evt_2ac2f15d9d61c74c0296",
@@ -113008,6 +113305,126 @@
       "point_type": "Points",
       "source_kind": "browser_receipt",
       "source_observation_id": "browser_event:2026-11-19-0145-TD bonus stars:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_8fcf94381a98d981de58",
+      "occurred_on": "2026-11-10",
+      "occurred_on_precision": "day",
+      "stars_delta": 14.6,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:65787696:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_e3ec330f5ae8ab40e7c3",
+      "occurred_on": "2026-11-10",
+      "occurred_on_precision": "day",
+      "stars_delta": -60,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:65787696:stars_redeemed",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_40c9c4db7bdf28ddc87b",
+      "occurred_on": "2026-11-10",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.0,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:73698696:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_798dbbc0387367efa169",
+      "occurred_on": "2026-11-12",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.0,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71560196:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_466385adbedcfedddd3f",
+      "occurred_on": "2026-11-14",
+      "occurred_on_precision": "day",
+      "stars_delta": 3.6,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71827796:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_b8dc42e7c73f01cf5daa",
+      "occurred_on": "2026-11-14",
+      "occurred_on_precision": "day",
+      "stars_delta": -60,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71827796:stars_redeemed",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_ca922a07d122dc5cdeee",
+      "occurred_on": "2026-11-14",
+      "occurred_on_precision": "day",
+      "stars_delta": 13.9,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:659327-2026-11-14-1525:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_0ec764a787aabb48ea99",
+      "occurred_on": "2026-11-15",
+      "occurred_on_precision": "day",
+      "stars_delta": 9.1,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:65851796:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_63249470744823c3c7aa",
+      "occurred_on": "2026-11-15",
+      "occurred_on_precision": "day",
+      "stars_delta": -60,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:65851796:stars_redeemed",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_5bb64648c12874ebd4d4",
+      "occurred_on": "2026-11-09",
+      "occurred_on_precision": "day",
+      "stars_delta": 22.1,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_event:2026-11-09-1111-longos markham purchase stars (receipt unavailable):stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_8d9621410e2ef8022efa",
+      "occurred_on": "2026-11-14",
+      "occurred_on_precision": "day",
+      "stars_delta": 50,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_event:2026-11-14-1523-reload bonus:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_68e939c40ca6a2cb7cc7",
+      "occurred_on": "2026-11-14",
+      "occurred_on_precision": "day",
+      "stars_delta": 10,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_event:2026-11-14-1525-promotion:stars",
       "status": "active"
     }
   ]
