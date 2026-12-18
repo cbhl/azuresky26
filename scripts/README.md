@@ -6,6 +6,7 @@
 | [`render_travel_map.py`](render_travel_map.py) | `data/flights.json` → `static/images/travel-map.svg` (also called by import) |
 | [`starbucks_fetch.py`](starbucks_fetch.py) | Live session → `data/starbucks/all-items.json` + `receipts.json` (incremental) |
 | [`starbucks_browser_fetch.py`](starbucks_browser_fetch.py) | Cookie-free alternative to `starbucks_fetch.py`: browser-use + Bitwarden drive starbucks.ca, record the page's own history/receipt responses, and merge only new activity into `history.json` |
+| [`starbucks_merge_receipts.py`](starbucks_merge_receipts.py) | Browser-pulled receipts JSON → `history.json` (merge only; aggregations and diagrams stay with `starbucks_import.py` + `render_starbucks_map.py`) |
 | [`starbucks_import.py`](starbucks_import.py) | `data/starbucks/receipts.json` + `all-items.json` + `stores-gta.json` → `starbucks.json` |
 | [`starbucks_caffeine.py`](starbucks_caffeine.py) | Ledger visits → daily and hour-of-day caffeine estimate (`caffeine` block in `starbucks.json`; called by import). Edit its `RULES`/`TABLES` to change the estimate |
 | [`fetch_starbucks_basemap.py`](fetch_starbucks_basemap.py) | Overpass OSM → `data/starbucks/basemap.json` (roads, water, labels; rare refresh) |
@@ -96,6 +97,24 @@ overlap) is paged and only those receipts are opened. Use `--full` to re-pull
 everything and `--name NAME` to reuse an already-running daemon. A cloud
 browser bills until stopped, so use `--stop-browser` (or stop it yourself).
 Sign-in stops with an error if Starbucks asks for MFA or a captcha.
+
+### Manual browser receipts (any signed-in browser)
+
+When neither fetch path is available, a signed-in browser can read
+`/account/history` and each "View receipt" dialog directly and write the
+results to a receipts JSON file (schema in the script's docstring).
+`starbucks_merge_receipts.py` is the second half of that path: it merges the
+file into the ledger and does nothing else, so a fetch can be reviewed in
+`history.json` before anything derived from it is rebuilt. Receipt numbers
+are the dedupe key, so re-running the same file adds no visits.
+
+```bash
+python3 scripts/starbucks_merge_receipts.py receipts.json
+python3 scripts/starbucks_import.py
+python3 scripts/render_starbucks_map.py
+zola check
+zola build
+```
 
 Basemap (roads/water/labels) is committed as `data/starbucks/basemap.json`.
 Refresh rarely:
