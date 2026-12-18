@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 523,
-  "receipt_count": 942,
+  "history_count": 528,
+  "receipt_count": 948,
   "stars": {
-    "earned": 25589.5,
-    "redeemed": 25365.6,
+    "earned": 25863.4,
+    "redeemed": 25565.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 942,
+  "visit_count": 948,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,6 +716,12 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-11-23": 1,
+      "2026-11-24": 1,
+      "2026-11-25": 1,
+      "2026-11-26": 1,
+      "2026-11-27": 1,
+      "2026-11-29": 1,
       "2026-11-30": 1,
       "2026-12-01": 2,
       "2026-12-03": 1,
@@ -727,8 +733,8 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 695,
-    "total_events": 942
+    "total_days_active": 701,
+    "total_events": 948
   },
   "standalone": {
     "total": 195,
@@ -800,7 +806,7 @@
     {
       "name": "Bayview & Romfield",
       "storeNumber": "23280-204964",
-      "count": 143,
+      "count": 144,
       "type": "standalone"
     },
     {
@@ -812,7 +818,7 @@
     {
       "name": "Yonge & Finch",
       "storeNumber": "4717-102447",
-      "count": 78,
+      "count": 80,
       "type": "standalone"
     },
     {
@@ -830,7 +836,7 @@
     {
       "name": "Yonge St & Hwy 7",
       "storeNumber": "54228-286471",
-      "count": 23,
+      "count": 24,
       "type": "standalone"
     },
     {
@@ -842,7 +848,7 @@
     {
       "name": "INDIGO - Hillcrest",
       "storeNumber": "55463-289303",
-      "count": 13,
+      "count": 14,
       "type": "other"
     }
   ],
@@ -904,7 +910,7 @@
       "region": "York Region",
       "lat": 43.83232,
       "lon": -79.40508,
-      "visits": 143
+      "visits": 144
     }
   ],
   "to_visit": [
@@ -2737,6 +2743,11 @@
       "storeName": "7787 Yonge St",
       "storeNumber": "",
       "firstSeen": "2025-07-23"
+    },
+    {
+      "storeName": "191 King St W",
+      "storeNumber": "78259-307615",
+      "firstSeen": "2026-11-27"
     }
   ],
   "recent": [
@@ -2856,6 +2867,64 @@
       ]
     },
     {
+      "date": "2026-11-29",
+      "store": "Yonge St & Hwy 7",
+      "standalone": true,
+      "region": "York Region",
+      "items": [
+        "Iced Green Tea",
+        "Starbucks Iced Coffee Blend"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "store": "191 King St W",
+      "standalone": false,
+      "region": null,
+      "items": [
+        "EARTH Water \u2013 500 mL"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "store": "Yonge & Finch",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Spinach, Feta and Cage Free Egg White Wrap",
+        "Cool Lime Refresher"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "store": "INDIGO - Hillcrest",
+      "standalone": false,
+      "region": "York Region",
+      "items": [
+        "Iced Green Tea"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "store": "Yonge & Finch",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Everything Croissant & Roasted Ham Sandwich",
+        "Starbucks Iced Coffee Blend"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "store": "Bayview & Romfield",
+      "standalone": true,
+      "region": "York Region",
+      "items": [
+        "Iced Green Tea",
+        "Starbucks Iced Coffee Blend"
+      ]
+    },
+    {
       "date": "2026-10-10",
       "store": "INDIGO - Hillcrest",
       "standalone": false,
@@ -2873,62 +2942,6 @@
       "region": "York Region",
       "items": [
         "Iced Caff\u00e8 Americano"
-      ]
-    },
-    {
-      "date": "2026-10-08",
-      "store": "Bayview & Romfield",
-      "standalone": true,
-      "region": "York Region",
-      "items": [
-        "Rolled Steel-Cut Oatmeal",
-        "Iced Caff\u00e8 Americano"
-      ]
-    },
-    {
-      "date": "2026-10-08",
-      "store": "Yonge & King",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Iced Green Tea"
-      ]
-    },
-    {
-      "date": "2026-10-08",
-      "store": "Union XP Go-West York Concours",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Iced Caff\u00e8 Americano"
-      ]
-    },
-    {
-      "date": "2026-10-08",
-      "store": "Yonge & King",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Chocolate Croissant"
-      ]
-    },
-    {
-      "date": "2026-10-06",
-      "store": "Yonge & King",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Starbucks\u00ae Iced Coffee Blend"
-      ]
-    },
-    {
-      "date": "2026-10-06",
-      "store": "Yonge & Finch",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Iced Green Tea",
-        "Double-Smoked Bacon, Cheddar & Egg Sandwich"
       ]
     }
   ],
@@ -4404,7 +4417,7 @@
         "lon": -79.41622,
         "standalone": true,
         "visited": true,
-        "visits": 78,
+        "visits": 80,
         "region": "Toronto"
       },
       {
@@ -4539,7 +4552,7 @@
         "lon": -79.40508,
         "standalone": true,
         "visited": true,
-        "visits": 143,
+        "visits": 144,
         "region": "York Region"
       },
       {
@@ -4602,7 +4615,7 @@
         "lon": -79.43523,
         "standalone": false,
         "visited": true,
-        "visits": 13,
+        "visits": 14,
         "region": "York Region"
       },
       {
@@ -4638,7 +4651,7 @@
         "lon": -79.43027,
         "standalone": true,
         "visited": true,
-        "visits": 23,
+        "visits": 24,
         "region": "York Region"
       },
       {
@@ -4755,9 +4768,9 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1054,
-    "visit_days": 695,
-    "avg_mg_per_visit_day": 165,
+    "drink_count": 1061,
+    "visit_days": 701,
+    "avg_mg_per_visit_day": 164,
     "days": {
       "2022-01-04": 90,
       "2022-02-03": 245,
@@ -5393,6 +5406,11 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-11-23": 195,
+      "2026-11-24": 165,
+      "2026-11-25": 30,
+      "2026-11-26": 45,
+      "2026-11-29": 195,
       "2026-11-30": 165,
       "2026-12-01": 75,
       "2026-12-03": 165,
@@ -5661,8 +5679,8 @@
         0,
         0,
         0,
-        0,
-        600,
+        435,
+        795,
         225,
         495
       ],
@@ -5922,8 +5940,8 @@
         0,
         0,
         0,
-        0,
         5,
+        6,
         2,
         3
       ]
@@ -5932,7 +5950,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 198,
+      "visit_days": 204,
       "mg_by_hour": [
         0,
         0,
@@ -5943,15 +5961,15 @@
         1540,
         635,
         1645,
-        2730,
+        2940,
         4630,
         1400,
         2945,
-        1280,
+        1475,
         2975,
         2085,
         3335,
-        2850,
+        3075,
         2445,
         2395,
         1490,
