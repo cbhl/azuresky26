@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
   "activity_timezone": "America/Toronto",
-  "updated_at": "2026-10-11T08:38:12Z",
+  "updated_at": "2026-12-18T15:27:23Z",
   "sources": [
     "api_export",
+    "browser_receipt",
     "ca_customer_information_report",
     "us_customer_information_report"
   ],
@@ -42264,6 +42265,24 @@
       "raw_item_names": [
         "Iced Peach Green Tea Lemonade"
       ]
+    },
+    {
+      "observation_id": "browser_receipt:72343196",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:73589596",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:73593096",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
     }
   ],
   "visits": [
@@ -86479,6 +86498,129 @@
         "method": "api_identity",
         "confidence": "exact"
       }
+    },
+    {
+      "visit_id": "evt_f4ad7e0c702046df94d4",
+      "status": "active",
+      "occurred_at": "2026-12-16T15:40:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-16",
+      "local_second": "2026-12-16 10:40:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 5.25,
+      "store": {
+        "name_raw": "Yonge & King",
+        "name_key": "yonge and king",
+        "catalog_store_number": "4300-884",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:72343196"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_7500e17aa5c53c6082c1",
+      "status": "active",
+      "occurred_at": "2026-12-17T15:11:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-17",
+      "local_second": "2026-12-17 10:11:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 6.25,
+      "store": {
+        "name_raw": "Yonge & King",
+        "name_key": "yonge and king",
+        "catalog_store_number": "4300-884",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:73589596"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_555e0e25ed1e0f7c9cc8",
+      "status": "active",
+      "occurred_at": "2026-12-18T15:22:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-18",
+      "local_second": "2026-12-18 10:22:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 6.25,
+      "store": {
+        "name_raw": "221 Queen Street West",
+        "name_key": "221 queen street west",
+        "catalog_store_number": "82862-311997",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:73593096"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
     }
   ],
   "stars": [
@@ -111320,6 +111462,36 @@
       "point_type": "Points",
       "source_kind": "api_export",
       "source_observation_id": "api_export:history:6392690316117824181:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_112b11b4be1a7dae4255",
+      "occurred_on": "2026-12-16",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.9,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:72343196:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_b3f6345316f4712f4285",
+      "occurred_on": "2026-12-17",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.9,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:73589596:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_3397928cfdbf7f3834a1",
+      "occurred_on": "2026-12-18",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.9,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:73593096:stars",
       "status": "active"
     }
   ]
