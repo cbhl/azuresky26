@@ -5,14 +5,14 @@
     "max": "2026-12-18"
   },
   "history_count": 549,
-  "receipt_count": 969,
+  "receipt_count": 972,
   "stars": {
-    "earned": 26444.4,
+    "earned": 26652.1,
     "redeemed": 26485.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 969,
+  "visit_count": 972,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,6 +716,9 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-10-26": 1,
+      "2026-10-27": 1,
+      "2026-10-28": 1,
       "2026-11-03": 1,
       "2026-11-04": 1,
       "2026-11-05": 3,
@@ -746,8 +749,8 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 714,
-    "total_events": 969
+    "total_days_active": 717,
+    "total_events": 972
   },
   "standalone": {
     "total": 195,
@@ -2746,6 +2749,11 @@
       "storeName": "7787 Yonge St",
       "storeNumber": "",
       "firstSeen": "2025-07-23"
+    },
+    {
+      "storeName": "Target San Francisco CENTRAL 2",
+      "storeNumber": "18113-165906",
+      "firstSeen": "2026-10-26"
     },
     {
       "storeName": "191 King St W",
@@ -4771,8 +4779,8 @@
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
     "drink_count": 1088,
-    "visit_days": 714,
-    "avg_mg_per_visit_day": 165,
+    "visit_days": 717,
+    "avg_mg_per_visit_day": 164,
     "days": {
       "2022-01-04": 90,
       "2022-02-03": 245,
@@ -5951,7 +5959,7 @@
         4,
         0,
         0,
-        0,
+        3,
         4,
         4,
         5,
@@ -5965,7 +5973,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 217,
+      "visit_days": 220,
       "mg_by_hour": [
         0,
         0,

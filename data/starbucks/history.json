@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "activity_timezone": "America/Toronto",
-  "updated_at": "2026-12-18T15:42:37Z",
+  "updated_at": "2026-12-18T15:44:21Z",
   "sources": [
     "api_export",
     "browser_receipt",
@@ -42496,6 +42496,24 @@
     },
     {
       "observation_id": "browser_receipt:72188896",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:6299276601588527",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:6300276601599688",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:6301276601599941",
       "record_type": "browser_receipt",
       "source_kind": "browser_receipt",
       "status": "active"
@@ -86716,10 +86734,133 @@
       }
     },
     {
+      "visit_id": "evt_a5cf488e3afe12c644fa",
+      "status": "active",
+      "occurred_at": "2026-10-26T19:28:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-10-26",
+      "local_second": "2026-10-26 12:28:00",
+      "source_profile_countries": [
+        "US"
+      ],
+      "currency": "USD",
+      "amount_lines_sum": null,
+      "amount_order_total": 12.18,
+      "store": {
+        "name_raw": "Target San Francisco CENTRAL 2",
+        "name_key": "target san francisco central 2",
+        "catalog_store_number": "18113-165906",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "In-café Purchase",
+          "name_key": "in-café purchase",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:6299276601588527"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_36b57f52ff5038bcbbb3",
+      "status": "active",
+      "occurred_at": "2026-10-27T18:49:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-10-27",
+      "local_second": "2026-10-27 11:49:00",
+      "source_profile_countries": [
+        "US"
+      ],
+      "currency": "USD",
+      "amount_lines_sum": null,
+      "amount_order_total": 12.18,
+      "store": {
+        "name_raw": "Target San Francisco CENTRAL 2",
+        "name_key": "target san francisco central 2",
+        "catalog_store_number": "18113-165906",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "In-café Purchase",
+          "name_key": "in-café purchase",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:6300276601599688"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_7a37a5ed2d74f350b24d",
+      "status": "active",
+      "occurred_at": "2026-10-28T18:49:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-10-28",
+      "local_second": "2026-10-28 11:49:00",
+      "source_profile_countries": [
+        "US"
+      ],
+      "currency": "USD",
+      "amount_lines_sum": null,
+      "amount_order_total": 11.31,
+      "store": {
+        "name_raw": "Target San Francisco CENTRAL 2",
+        "name_key": "target san francisco central 2",
+        "catalog_store_number": "18113-165906",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "In-café Purchase",
+          "name_key": "in-café purchase",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:6301276601599941"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
       "visit_id": "evt_0bedb7278b5b42bc03e8",
       "status": "active",
       "occurred_at": "2026-11-03T14:29:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-03",
       "local_second": "2026-11-03 09:29:00",
@@ -86728,7 +86869,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 15.06,
       "store": {
         "name_raw": "Yonge & Finch",
         "name_key": "yonge and finch",
@@ -86759,13 +86899,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 15.06
     },
     {
       "visit_id": "evt_27c364d2dfa9697d369e",
       "status": "active",
       "occurred_at": "2026-11-04T22:15:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-04",
       "local_second": "2026-11-04 17:15:00",
@@ -86774,7 +86915,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 10.28,
       "store": {
         "name_raw": "Yonge St & Hwy 7",
         "name_key": "yonge st and hwy 7",
@@ -86805,13 +86945,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 10.28
     },
     {
       "visit_id": "evt_6af59cef4fa0ce32dc39",
       "status": "active",
       "occurred_at": "2026-11-05T14:31:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-05",
       "local_second": "2026-11-05 09:31:00",
@@ -86820,7 +86961,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 15.06,
       "store": {
         "name_raw": "Yonge & Finch",
         "name_key": "yonge and finch",
@@ -86851,13 +86991,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 15.06
     },
     {
       "visit_id": "evt_ba3d30c687190c7e9fff",
       "status": "active",
       "occurred_at": "2026-11-05T17:22:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-05",
       "local_second": "2026-11-05 12:22:00",
@@ -86866,7 +87007,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 5.25,
       "store": {
         "name_raw": "Royal Bank Plaza PATH",
         "name_key": "royal bank plaza path",
@@ -86892,13 +87032,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 5.25
     },
     {
       "visit_id": "evt_3f365273c4f20c072aee",
       "status": "active",
       "occurred_at": "2026-11-06T00:56:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-05",
       "local_second": "2026-11-05 19:56:00",
@@ -86907,7 +87048,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 3.31,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86933,13 +87073,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 3.31
     },
     {
       "visit_id": "evt_ef375d21864c150e2ae9",
       "status": "active",
       "occurred_at": "2026-11-07T20:59:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-07",
       "local_second": "2026-11-07 15:59:00",
@@ -86948,7 +87089,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 11.07,
       "store": {
         "name_raw": "INDIGO - Hillcrest",
         "name_key": "indigo - hillcrest",
@@ -86979,13 +87119,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 11.07
     },
     {
       "visit_id": "evt_2cf1a0e15046ffddbd6a",
       "status": "active",
       "occurred_at": "2026-11-08T19:49:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-11-08",
       "local_second": "2026-11-08 14:49:00",
@@ -86994,7 +87135,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 7.68,
       "store": {
         "name_raw": "Yonge St & Hwy 7",
         "name_key": "yonge st and hwy 7",
@@ -87025,7 +87165,8 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 7.68
     },
     {
       "visit_id": "evt_9dcf8c178ecebc63cc00",
@@ -113899,6 +114040,56 @@
       "point_type": "Points",
       "source_kind": "browser_receipt",
       "source_observation_id": "browser_event:2026-11-03-1715-standalone redemption:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_7943da6fd74b64d97ed3",
+      "occurred_on": "2026-10-26",
+      "occurred_on_precision": "day",
+      "stars_delta": 19.7,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:6299276601588527:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_ae62b14e9501d7913bb6",
+      "occurred_on": "2026-10-27",
+      "occurred_on_precision": "day",
+      "stars_delta": 19.7,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:6300276601599688:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_c5c3b3fc32bb6d409090",
+      "occurred_on": "2026-10-28",
+      "occurred_on_precision": "day",
+      "stars_delta": 18.3,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:6301276601599941:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_02eb1cdb4420a4d3ad91",
+      "occurred_on": "2026-10-28",
+      "occurred_on_precision": "day",
+      "stars_delta": 50,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_event:2026-10-28-1149-reload bonus:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_ccfe639f4ff3f4e818e6",
+      "occurred_on": "2026-10-30",
+      "occurred_on_precision": "day",
+      "stars_delta": 100,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_event:2026-10-30-0157-TD bonus stars:stars",
       "status": "active"
     }
   ]
