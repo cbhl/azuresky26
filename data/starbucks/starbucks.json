@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 554,
-  "receipt_count": 977,
+  "history_count": 559,
+  "receipt_count": 982,
   "stars": {
-    "earned": 26805.0,
-    "redeemed": 26745.6,
+    "earned": 27104.3,
+    "redeemed": 27005.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 977,
+  "visit_count": 982,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,6 +716,10 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-10-13": 2,
+      "2026-10-14": 1,
+      "2026-10-15": 1,
+      "2026-10-17": 1,
       "2026-10-19": 1,
       "2026-10-20": 1,
       "2026-10-22": 2,
@@ -753,8 +757,8 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 721,
-    "total_events": 977
+    "total_days_active": 725,
+    "total_events": 982
   },
   "standalone": {
     "total": 195,
@@ -799,7 +803,7 @@
     },
     {
       "item": "Cool Lime Lemonade Refresher",
-      "count": 55
+      "count": 56
     },
     {
       "item": "Starbucks\u00ae Iced Coffee Blend",
@@ -815,7 +819,7 @@
     },
     {
       "item": "Iced Green Tea",
-      "count": 37
+      "count": 38
     },
     {
       "item": "Sugar Plum Cheese Danish Us",
@@ -826,7 +830,7 @@
     {
       "name": "Bayview & Romfield",
       "storeNumber": "23280-204964",
-      "count": 147,
+      "count": 149,
       "type": "standalone"
     },
     {
@@ -838,7 +842,7 @@
     {
       "name": "Yonge & Finch",
       "storeNumber": "4717-102447",
-      "count": 86,
+      "count": 88,
       "type": "standalone"
     },
     {
@@ -931,7 +935,7 @@
       "region": "York Region",
       "lat": 43.83232,
       "lon": -79.40508,
-      "visits": 147
+      "visits": 149
     }
   ],
   "to_visit": [
@@ -4395,7 +4399,7 @@
         "lon": -79.38191,
         "standalone": true,
         "visited": true,
-        "visits": 8,
+        "visits": 9,
         "region": "Toronto"
       },
       {
@@ -4440,7 +4444,7 @@
         "lon": -79.41622,
         "standalone": true,
         "visited": true,
-        "visits": 86,
+        "visits": 88,
         "region": "Toronto"
       },
       {
@@ -4575,7 +4579,7 @@
         "lon": -79.40508,
         "standalone": true,
         "visited": true,
-        "visits": 147,
+        "visits": 149,
         "region": "York Region"
       },
       {
@@ -4791,8 +4795,8 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1093,
-    "visit_days": 721,
+    "drink_count": 1100,
+    "visit_days": 725,
     "avg_mg_per_visit_day": 164,
     "days": {
       "2022-01-04": 90,
@@ -5429,6 +5433,10 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-10-13": 330,
+      "2026-10-14": 270,
+      "2026-10-15": 30,
+      "2026-10-17": 70,
       "2026-10-19": 195,
       "2026-10-20": 30,
       "2026-10-22": 165,
@@ -5713,7 +5721,7 @@
         1200,
         1170,
         1185,
-        0,
+        700,
         390,
         165,
         685,
@@ -5974,7 +5982,7 @@
         6,
         6,
         4,
-        0,
+        4,
         3,
         4,
         4,
@@ -5990,7 +5998,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 224,
+      "visit_days": 228,
       "mg_by_hour": [
         0,
         0,
@@ -6000,17 +6008,17 @@
         225,
         1540,
         635,
-        1975,
-        3560,
+        2140,
+        3590,
         4630,
         1430,
         3110,
         1475,
         3170,
         2890,
-        3695,
-        3450,
-        2445,
+        3965,
+        3520,
+        2610,
         2420,
         1670,
         150,
