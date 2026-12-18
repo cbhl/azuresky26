@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "activity_timezone": "America/Toronto",
-  "updated_at": "2026-12-18T15:30:23Z",
+  "updated_at": "2026-12-18T15:33:03Z",
   "sources": [
     "api_export",
     "browser_receipt",
@@ -42298,6 +42298,42 @@
     },
     {
       "observation_id": "browser_receipt:72875296",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:66084696",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:71036896",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:71501596",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:71373396",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:71677196",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:669273-2026-12-05-1159",
       "record_type": "browser_receipt",
       "source_kind": "browser_receipt",
       "status": "active"
@@ -86518,10 +86554,286 @@
       }
     },
     {
+      "visit_id": "evt_dd3037d068a5f651614d",
+      "status": "active",
+      "occurred_at": "2026-11-30T15:18:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-30",
+      "local_second": "2026-11-30 10:18:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 16.41,
+      "store": {
+        "name_raw": "Yonge & Finch",
+        "name_key": "yonge and finch",
+        "catalog_store_number": "4717-102447",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Spinach, Feta and Cage Free Egg White Wrap",
+          "name_key": "spinach, feta and cage free egg white wrap",
+          "quantity": null
+        },
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:66084696"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_fe329f4a1f46c53bae36",
+      "status": "active",
+      "occurred_at": "2026-12-01T13:57:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-01",
+      "local_second": "2026-12-01 08:57:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 13.53,
+      "store": {
+        "name_raw": "Yonge & Finch",
+        "name_key": "yonge and finch",
+        "catalog_store_number": "4717-102447",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Cool Lime Refresher",
+          "name_key": "cool lime refresher",
+          "quantity": null
+        },
+        {
+          "name": "8 Maple Mini Pancakes",
+          "name_key": "8 maple mini pancakes",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:71036896"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_1f8ede7693710617e71b",
+      "status": "active",
+      "occurred_at": "2026-12-01T16:32:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-01",
+      "local_second": "2026-12-01 11:32:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 2.26,
+      "store": {
+        "name_raw": "Yonge & King",
+        "name_key": "yonge and king",
+        "catalog_store_number": "4300-884",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:71501596"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_c707aceaa6b6af511d2e",
+      "status": "active",
+      "occurred_at": "2026-12-03T13:58:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-03",
+      "local_second": "2026-12-03 08:58:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 12.51,
+      "store": {
+        "name_raw": "Yonge & Finch",
+        "name_key": "yonge and finch",
+        "catalog_store_number": "4717-102447",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Bacon, Sausage & Egg Wrap",
+          "name_key": "bacon, sausage and egg wrap",
+          "quantity": null
+        },
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:71373396"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_ecf24fa13576a749e439",
+      "status": "active",
+      "occurred_at": "2026-12-04T16:46:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-04",
+      "local_second": "2026-12-04 11:46:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 14.94,
+      "store": {
+        "name_raw": "Bayview & Romfield",
+        "name_key": "bayview and romfield",
+        "catalog_store_number": "23280-204964",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        },
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:71677196"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_82818ee3c312232eea59",
+      "status": "active",
+      "occurred_at": "2026-12-05T16:59:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-05",
+      "local_second": "2026-12-05 11:59:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 12.71,
+      "store": {
+        "name_raw": "Yonge & Brookdale",
+        "name_key": "yonge and brookdale",
+        "catalog_store_number": "4254-586",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "EARTH Water – 500 mL",
+          "name_key": "earth water – 500 ml",
+          "quantity": null
+        },
+        {
+          "name": "Cranberry Bliss Bar",
+          "name_key": "cranberry bliss bar",
+          "quantity": null
+        },
+        {
+          "name": "Ginger Molasses Cookie",
+          "name_key": "ginger molasses cookie",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:669273-2026-12-05-1159"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
       "visit_id": "evt_a592d429d985b257fbb4",
       "status": "active",
       "occurred_at": "2026-12-07T12:36:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-12-07",
       "local_second": "2026-12-07 07:36:00",
@@ -86530,7 +86842,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 10.83,
       "store": {
         "name_raw": "221 Queen Street West",
         "name_key": "221 queen street west",
@@ -86561,13 +86872,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 10.83
     },
     {
       "visit_id": "evt_f81d053c1b64a4eb48e6",
       "status": "active",
       "occurred_at": "2026-12-07T15:23:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-12-07",
       "local_second": "2026-12-07 10:23:00",
@@ -86576,7 +86888,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 4.69,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86602,13 +86913,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 4.69
     },
     {
       "visit_id": "evt_c46eaeb2ecb1b25ca9b5",
       "status": "active",
       "occurred_at": "2026-12-10T14:32:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-12-10",
       "local_second": "2026-12-10 09:32:00",
@@ -86617,7 +86929,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 6.69,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86643,7 +86954,8 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 6.69
     },
     {
       "visit_id": "evt_f4ad7e0c702046df94d4",
@@ -111668,6 +111980,86 @@
       "point_type": "Points",
       "source_kind": "browser_receipt",
       "source_observation_id": "browser_receipt:72875296:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_6d6a2186ecc88e34c64e",
+      "occurred_on": "2026-11-30",
+      "occurred_on_precision": "day",
+      "stars_delta": 17.1,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:66084696:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_604dc2212efbaf7095d1",
+      "occurred_on": "2026-12-01",
+      "occurred_on_precision": "day",
+      "stars_delta": 17.3,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71036896:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_fc1cc1e843b2f40987b9",
+      "occurred_on": "2026-12-01",
+      "occurred_on_precision": "day",
+      "stars_delta": 3.6,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71501596:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_037eb42589cac06ba536",
+      "occurred_on": "2026-12-01",
+      "occurred_on_precision": "day",
+      "stars_delta": -60,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71501596:stars_redeemed",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_72a789fe83105477cae3",
+      "occurred_on": "2026-12-03",
+      "occurred_on_precision": "day",
+      "stars_delta": 11.3,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71373396:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_e29debd995dc6dff8781",
+      "occurred_on": "2026-12-03",
+      "occurred_on_precision": "day",
+      "stars_delta": -100,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71373396:stars_redeemed",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_585948b10b2bb99ede21",
+      "occurred_on": "2026-12-04",
+      "occurred_on_precision": "day",
+      "stars_delta": 14.9,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:71677196:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_0efccf292e95aba1996c",
+      "occurred_on": "2026-12-05",
+      "occurred_on_precision": "day",
+      "stars_delta": 19.1,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:669273-2026-12-05-1159:stars",
       "status": "active"
     }
   ]

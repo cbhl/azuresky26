@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 517,
-  "receipt_count": 936,
+  "history_count": 523,
+  "receipt_count": 942,
   "stars": {
-    "earned": 25506.2,
-    "redeemed": 25205.6,
+    "earned": 25589.5,
+    "redeemed": 25365.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 936,
+  "visit_count": 942,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,25 +716,30 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-11-30": 1,
+      "2026-12-01": 2,
+      "2026-12-03": 1,
+      "2026-12-04": 1,
+      "2026-12-05": 1,
       "2026-12-07": 2,
       "2026-12-10": 1,
       "2026-12-16": 1,
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 690,
-    "total_events": 936
+    "total_days_active": 695,
+    "total_events": 942
   },
   "standalone": {
     "total": 195,
-    "visited": 46,
-    "remaining": 149
+    "visited": 47,
+    "remaining": 148
   },
   "by_region": [
     {
       "region": "Toronto",
       "total": 92,
-      "visited": 30
+      "visited": 31
     },
     {
       "region": "Peel",
@@ -795,7 +800,7 @@
     {
       "name": "Bayview & Romfield",
       "storeNumber": "23280-204964",
-      "count": 142,
+      "count": 143,
       "type": "standalone"
     },
     {
@@ -807,7 +812,7 @@
     {
       "name": "Yonge & Finch",
       "storeNumber": "4717-102447",
-      "count": 75,
+      "count": 78,
       "type": "standalone"
     },
     {
@@ -831,7 +836,7 @@
     {
       "name": "Yonge & King",
       "storeNumber": "4300-884",
-      "count": 14,
+      "count": 15,
       "type": "standalone"
     },
     {
@@ -880,6 +885,7 @@
     "Vaughan Mills - Entry 2 Food C",
     "Victoria Park & Consumers Rd.",
     "Victoria Terrace",
+    "Yonge & Brookdale",
     "Yonge & Brookside",
     "Yonge & Dundas",
     "Yonge & Finch",
@@ -898,7 +904,7 @@
       "region": "York Region",
       "lat": 43.83232,
       "lon": -79.40508,
-      "visits": 142
+      "visits": 143
     }
   ],
   "to_visit": [
@@ -1549,17 +1555,6 @@
       "address": "66 Wellington Street West, Toronto",
       "lat": 43.64723,
       "lon": -79.38091,
-      "drive_thru": false
-    },
-    {
-      "id": "4254-586",
-      "name": "Yonge & Brookdale",
-      "street": "3250-3252 Yonge Street",
-      "city": "Toronto",
-      "region": "Toronto",
-      "address": "3250-3252 Yonge Street, Toronto",
-      "lat": 43.72981,
-      "lon": -79.40364,
       "drive_thru": false
     },
     {
@@ -2801,6 +2796,66 @@
       ]
     },
     {
+      "date": "2026-12-05",
+      "store": "Yonge & Brookdale",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "EARTH Water \u2013 500 mL",
+        "Cranberry Bliss Bar",
+        "Ginger Molasses Cookie"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "store": "Bayview & Romfield",
+      "standalone": true,
+      "region": "York Region",
+      "items": [
+        "Iced Green Tea",
+        "Starbucks Iced Coffee Blend"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "store": "Yonge & Finch",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Bacon, Sausage & Egg Wrap",
+        "Starbucks Iced Coffee Blend"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "store": "Yonge & King",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Iced Green Tea"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "store": "Yonge & Finch",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Cool Lime Refresher",
+        "8 Maple Mini Pancakes"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "store": "Yonge & Finch",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Spinach, Feta and Cage Free Egg White Wrap",
+        "Starbucks Iced Coffee Blend"
+      ]
+    },
+    {
       "date": "2026-10-10",
       "store": "INDIGO - Hillcrest",
       "standalone": false,
@@ -2874,62 +2929,6 @@
       "items": [
         "Iced Green Tea",
         "Double-Smoked Bacon, Cheddar & Egg Sandwich"
-      ]
-    },
-    {
-      "date": "2026-10-05",
-      "store": "Bayview & Romfield",
-      "standalone": true,
-      "region": "York Region",
-      "items": [
-        "Iced Green Tea"
-      ]
-    },
-    {
-      "date": "2026-10-05",
-      "store": "Bayview & Romfield",
-      "standalone": true,
-      "region": "York Region",
-      "items": [
-        "Iced Caff\u00e8 Americano"
-      ]
-    },
-    {
-      "date": "2026-10-02",
-      "store": "Bayview & Romfield",
-      "standalone": true,
-      "region": "York Region",
-      "items": [
-        "Cinnamon Coffee Cake",
-        "Starbucks\u00ae Iced Coffee Blend"
-      ]
-    },
-    {
-      "date": "2026-10-01",
-      "store": "Yonge & King",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Iced Green Tea"
-      ]
-    },
-    {
-      "date": "2026-10-01",
-      "store": "Yonge & King",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Cool Lime Lemonade Refresher"
-      ]
-    },
-    {
-      "date": "2026-10-01",
-      "store": "Yonge & Finch",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Iced Green Tea",
-        "Sausage, Cheddar & Egg Sandwich"
       ]
     }
   ],
@@ -4377,8 +4376,8 @@
         "lat": 43.72981,
         "lon": -79.40364,
         "standalone": true,
-        "visited": false,
-        "visits": 0,
+        "visited": true,
+        "visits": 1,
         "region": "Toronto"
       },
       {
@@ -4405,7 +4404,7 @@
         "lon": -79.41622,
         "standalone": true,
         "visited": true,
-        "visits": 75,
+        "visits": 78,
         "region": "Toronto"
       },
       {
@@ -4414,7 +4413,7 @@
         "lon": -79.37813,
         "standalone": true,
         "visited": true,
-        "visits": 14,
+        "visits": 15,
         "region": "Toronto"
       },
       {
@@ -4540,7 +4539,7 @@
         "lon": -79.40508,
         "standalone": true,
         "visited": true,
-        "visits": 142,
+        "visits": 143,
         "region": "York Region"
       },
       {
@@ -4756,8 +4755,8 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1048,
-    "visit_days": 690,
+    "drink_count": 1054,
+    "visit_days": 695,
     "avg_mg_per_visit_day": 165,
     "days": {
       "2022-01-04": 90,
@@ -5394,6 +5393,10 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-11-30": 165,
+      "2026-12-01": 75,
+      "2026-12-03": 165,
+      "2026-12-04": 195,
       "2026-12-07": 195,
       "2026-12-10": 30,
       "2026-12-16": 165,
@@ -5659,7 +5662,7 @@
         0,
         0,
         0,
-        0,
+        600,
         225,
         495
       ],
@@ -5920,7 +5923,7 @@
         0,
         0,
         0,
-        0,
+        5,
         2,
         3
       ]
@@ -5929,7 +5932,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 193,
+      "visit_days": 198,
       "mg_by_hour": [
         0,
         0,
@@ -5939,10 +5942,10 @@
         225,
         1540,
         635,
-        1435,
+        1645,
         2730,
-        4465,
-        1175,
+        4630,
+        1400,
         2945,
         1280,
         2975,
