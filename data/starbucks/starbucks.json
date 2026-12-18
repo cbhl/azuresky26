@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 542,
-  "receipt_count": 962,
+  "history_count": 549,
+  "receipt_count": 969,
   "stars": {
-    "earned": 26357.5,
-    "redeemed": 26045.6,
+    "earned": 26444.4,
+    "redeemed": 26485.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 962,
+  "visit_count": 969,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,6 +716,11 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-11-03": 1,
+      "2026-11-04": 1,
+      "2026-11-05": 3,
+      "2026-11-07": 1,
+      "2026-11-08": 1,
       "2026-11-10": 2,
       "2026-11-12": 1,
       "2026-11-14": 2,
@@ -741,19 +746,19 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 709,
-    "total_events": 962
+    "total_days_active": 714,
+    "total_events": 969
   },
   "standalone": {
     "total": 195,
-    "visited": 47,
-    "remaining": 148
+    "visited": 48,
+    "remaining": 147
   },
   "by_region": [
     {
       "region": "Toronto",
       "total": 92,
-      "visited": 31
+      "visited": 32
     },
     {
       "region": "Peel",
@@ -803,7 +808,7 @@
     },
     {
       "item": "Iced Green Tea",
-      "count": 33
+      "count": 35
     },
     {
       "item": "Sugar Plum Cheese Danish Us",
@@ -826,7 +831,7 @@
     {
       "name": "Yonge & Finch",
       "storeNumber": "4717-102447",
-      "count": 83,
+      "count": 85,
       "type": "standalone"
     },
     {
@@ -844,19 +849,19 @@
     {
       "name": "Yonge St & Hwy 7",
       "storeNumber": "54228-286471",
-      "count": 25,
+      "count": 27,
       "type": "standalone"
     },
     {
       "name": "Yonge & King",
       "storeNumber": "4300-884",
-      "count": 17,
+      "count": 18,
       "type": "standalone"
     },
     {
       "name": "INDIGO - Hillcrest",
       "storeNumber": "55463-289303",
-      "count": 14,
+      "count": 15,
       "type": "other"
     }
   ],
@@ -889,6 +894,7 @@
     "Markville Mall - Upper Level",
     "Midland & McNicoll",
     "Oak Ridges",
+    "Royal Bank Plaza PATH",
     "Sheppard & Leslie- CTC",
     "Spadina & Fort York",
     "Thornhill Woods",
@@ -1492,17 +1498,6 @@
       "address": "120 Adelaide Street West, Toronto",
       "lat": 43.64965,
       "lon": -79.38342,
-      "drive_thru": false
-    },
-    {
-      "id": "71639-306381",
-      "name": "Royal Bank Plaza PATH",
-      "street": "200 Bay Street",
-      "city": "Toronto",
-      "region": "Toronto",
-      "address": "200 Bay Street, Toronto",
-      "lat": 43.6461,
-      "lon": -79.37995,
       "drive_thru": false
     },
     {
@@ -4279,8 +4274,8 @@
         "lat": 43.6461,
         "lon": -79.37995,
         "standalone": true,
-        "visited": false,
-        "visits": 0,
+        "visited": true,
+        "visits": 1,
         "region": "Toronto"
       },
       {
@@ -4424,7 +4419,7 @@
         "lon": -79.41622,
         "standalone": true,
         "visited": true,
-        "visits": 83,
+        "visits": 85,
         "region": "Toronto"
       },
       {
@@ -4433,7 +4428,7 @@
         "lon": -79.37813,
         "standalone": true,
         "visited": true,
-        "visits": 17,
+        "visits": 18,
         "region": "Toronto"
       },
       {
@@ -4622,7 +4617,7 @@
         "lon": -79.43523,
         "standalone": false,
         "visited": true,
-        "visits": 14,
+        "visits": 15,
         "region": "York Region"
       },
       {
@@ -4658,7 +4653,7 @@
         "lon": -79.43027,
         "standalone": true,
         "visited": true,
-        "visits": 25,
+        "visits": 27,
         "region": "York Region"
       },
       {
@@ -4775,8 +4770,8 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1078,
-    "visit_days": 709,
+    "drink_count": 1088,
+    "visit_days": 714,
     "avg_mg_per_visit_day": 165,
     "days": {
       "2022-01-04": 90,
@@ -5413,6 +5408,11 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-11-03": 25,
+      "2026-11-04": 255,
+      "2026-11-05": 215,
+      "2026-11-07": 190,
+      "2026-11-08": 195,
       "2026-11-10": 195,
       "2026-11-12": 30,
       "2026-11-14": 255,
@@ -5691,8 +5691,8 @@
         0,
         0,
         0,
-        0,
-        480,
+        685,
+        675,
         1170,
         435,
         795,
@@ -5952,8 +5952,8 @@
         0,
         0,
         0,
-        0,
-        3,
+        4,
+        4,
         5,
         5,
         6,
@@ -5965,7 +5965,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 212,
+      "visit_days": 217,
       "mg_by_hour": [
         0,
         0,
@@ -5976,17 +5976,17 @@
         1540,
         635,
         1810,
-        3480,
+        3530,
         4630,
         1430,
-        2945,
+        3110,
         1475,
-        2975,
-        2505,
+        3170,
+        2695,
         3530,
-        3195,
+        3450,
         2445,
-        2395,
+        2420,
         1670,
         150,
         0,
