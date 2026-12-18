@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "activity_timezone": "America/Toronto",
-  "updated_at": "2026-12-18T15:27:23Z",
+  "updated_at": "2026-12-18T15:30:23Z",
   "sources": [
     "api_export",
     "browser_receipt",
@@ -42280,6 +42280,24 @@
     },
     {
       "observation_id": "browser_receipt:73593096",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:73213796",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:70939196",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:72875296",
       "record_type": "browser_receipt",
       "source_kind": "browser_receipt",
       "status": "active"
@@ -86500,10 +86518,138 @@
       }
     },
     {
+      "visit_id": "evt_a592d429d985b257fbb4",
+      "status": "active",
+      "occurred_at": "2026-12-07T12:36:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-07",
+      "local_second": "2026-12-07 07:36:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 10.83,
+      "store": {
+        "name_raw": "221 Queen Street West",
+        "name_key": "221 queen street west",
+        "catalog_store_number": "82862-311997",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Starbucks Iced Coffee Blend",
+          "name_key": "starbucks iced coffee blend",
+          "quantity": null
+        },
+        {
+          "name": "Ham & Swiss Croissant",
+          "name_key": "ham and swiss croissant",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:73213796"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_f81d053c1b64a4eb48e6",
+      "status": "active",
+      "occurred_at": "2026-12-07T15:23:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-07",
+      "local_second": "2026-12-07 10:23:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 4.69,
+      "store": {
+        "name_raw": "Yonge & King",
+        "name_key": "yonge and king",
+        "catalog_store_number": "4300-884",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:70939196"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
+      "visit_id": "evt_c46eaeb2ecb1b25ca9b5",
+      "status": "active",
+      "occurred_at": "2026-12-10T14:32:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-12-10",
+      "local_second": "2026-12-10 09:32:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 6.69,
+      "store": {
+        "name_raw": "Yonge & King",
+        "name_key": "yonge and king",
+        "catalog_store_number": "4300-884",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "Iced Green Tea",
+          "name_key": "iced green tea",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:72875296"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
+    },
+    {
       "visit_id": "evt_f4ad7e0c702046df94d4",
       "status": "active",
       "occurred_at": "2026-12-16T15:40:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-12-16",
       "local_second": "2026-12-16 10:40:00",
@@ -86512,7 +86658,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 5.25,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86538,13 +86683,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 5.25
     },
     {
       "visit_id": "evt_7500e17aa5c53c6082c1",
       "status": "active",
       "occurred_at": "2026-12-17T15:11:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-12-17",
       "local_second": "2026-12-17 10:11:00",
@@ -86553,7 +86699,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 6.25,
       "store": {
         "name_raw": "Yonge & King",
         "name_key": "yonge and king",
@@ -86579,13 +86724,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 6.25
     },
     {
       "visit_id": "evt_555e0e25ed1e0f7c9cc8",
       "status": "active",
       "occurred_at": "2026-12-18T15:22:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-12-18",
       "local_second": "2026-12-18 10:22:00",
@@ -86594,7 +86740,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 6.25,
       "store": {
         "name_raw": "221 Queen Street West",
         "name_key": "221 queen street west",
@@ -86620,7 +86765,8 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 6.25
     }
   ],
   "stars": [
@@ -111492,6 +111638,36 @@
       "point_type": "Points",
       "source_kind": "browser_receipt",
       "source_observation_id": "browser_receipt:73593096:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_f18f82e4138e713777be",
+      "occurred_on": "2026-12-07",
+      "occurred_on_precision": "day",
+      "stars_delta": 14.7,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:73213796:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_b4c0e0ce39362eb844cb",
+      "occurred_on": "2026-12-07",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.0,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:70939196:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_f67c24ad8117ad74841e",
+      "occurred_on": "2026-12-10",
+      "occurred_on_precision": "day",
+      "stars_delta": 7.0,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:72875296:stars",
       "status": "active"
     }
   ]

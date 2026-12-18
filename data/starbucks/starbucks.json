@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 514,
-  "receipt_count": 933,
+  "history_count": 517,
+  "receipt_count": 936,
   "stars": {
-    "earned": 25477.5,
+    "earned": 25506.2,
     "redeemed": 25205.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 933,
+  "visit_count": 936,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,12 +716,14 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-12-07": 2,
+      "2026-12-10": 1,
       "2026-12-16": 1,
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 688,
-    "total_events": 933
+    "total_days_active": 690,
+    "total_events": 936
   },
   "standalone": {
     "total": 195,
@@ -827,16 +829,16 @@
       "type": "standalone"
     },
     {
+      "name": "Yonge & King",
+      "storeNumber": "4300-884",
+      "count": 14,
+      "type": "standalone"
+    },
+    {
       "name": "INDIGO - Hillcrest",
       "storeNumber": "55463-289303",
       "count": 13,
       "type": "other"
-    },
-    {
-      "name": "Yonge & King",
-      "storeNumber": "4300-884",
-      "count": 12,
-      "type": "standalone"
     }
   ],
   "visited_stores": [
@@ -2771,6 +2773,34 @@
       ]
     },
     {
+      "date": "2026-12-10",
+      "store": "Yonge & King",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Iced Green Tea"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "store": "Yonge & King",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Iced Green Tea"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "store": "221 Queen Street West",
+      "standalone": true,
+      "region": "Toronto",
+      "items": [
+        "Starbucks Iced Coffee Blend",
+        "Ham & Swiss Croissant"
+      ]
+    },
+    {
       "date": "2026-10-10",
       "store": "INDIGO - Hillcrest",
       "standalone": false,
@@ -2900,37 +2930,6 @@
       "items": [
         "Iced Green Tea",
         "Sausage, Cheddar & Egg Sandwich"
-      ]
-    },
-    {
-      "date": "2026-09-30",
-      "store": "Bayview & Romfield",
-      "standalone": true,
-      "region": "York Region",
-      "items": [
-        "Rolled Steel-Cut Oatmeal",
-        "Iced Green Tea",
-        "Iced Caff\u00e8 Americano"
-      ]
-    },
-    {
-      "date": "2026-09-29",
-      "store": "Yonge St & Hwy 7",
-      "standalone": true,
-      "region": "York Region",
-      "items": [
-        "Double-Smoked Bacon, Cheddar & Egg Sandwich",
-        "Cool Lime Lemonade Refresher"
-      ]
-    },
-    {
-      "date": "2026-09-29",
-      "store": "Yonge & King",
-      "standalone": true,
-      "region": "Toronto",
-      "items": [
-        "Iced Green Tea Lemonade",
-        "Cinnamon Coffee Cake"
       ]
     }
   ],
@@ -3695,7 +3694,7 @@
         "lon": -79.38788,
         "standalone": true,
         "visited": true,
-        "visits": 2,
+        "visits": 3,
         "region": "Toronto"
       },
       {
@@ -4415,7 +4414,7 @@
         "lon": -79.37813,
         "standalone": true,
         "visited": true,
-        "visits": 12,
+        "visits": 14,
         "region": "Toronto"
       },
       {
@@ -4757,8 +4756,8 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1045,
-    "visit_days": 688,
+    "drink_count": 1048,
+    "visit_days": 690,
     "avg_mg_per_visit_day": 165,
     "days": {
       "2022-01-04": 90,
@@ -5395,6 +5394,8 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-12-07": 195,
+      "2026-12-10": 30,
       "2026-12-16": 165,
       "2026-12-17": 165,
       "2026-12-18": 165
@@ -5659,7 +5660,7 @@
         0,
         0,
         0,
-        0,
+        225,
         495
       ],
       "visit_days": [
@@ -5920,7 +5921,7 @@
         0,
         0,
         0,
-        0,
+        2,
         3
       ]
     },
@@ -5928,7 +5929,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 191,
+      "visit_days": 193,
       "mg_by_hour": [
         0,
         0,
@@ -5937,10 +5938,10 @@
         0,
         225,
         1540,
-        470,
+        635,
         1435,
-        2700,
-        4435,
+        2730,
+        4465,
         1175,
         2945,
         1280,
