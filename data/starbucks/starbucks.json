@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 528,
-  "receipt_count": 948,
+  "history_count": 536,
+  "receipt_count": 956,
   "stars": {
-    "earned": 25863.4,
-    "redeemed": 25565.6,
+    "earned": 26220.2,
+    "redeemed": 25865.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 948,
+  "visit_count": 956,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -716,6 +716,10 @@
       "2026-10-06": 2,
       "2026-10-08": 4,
       "2026-10-10": 2,
+      "2026-11-16": 2,
+      "2026-11-17": 3,
+      "2026-11-18": 1,
+      "2026-11-19": 2,
       "2026-11-23": 1,
       "2026-11-24": 1,
       "2026-11-25": 1,
@@ -733,8 +737,8 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 701,
-    "total_events": 948
+    "total_days_active": 705,
+    "total_events": 956
   },
   "standalone": {
     "total": 195,
@@ -779,7 +783,7 @@
     },
     {
       "item": "Cool Lime Lemonade Refresher",
-      "count": 54
+      "count": 55
     },
     {
       "item": "Starbucks\u00ae Iced Coffee Blend",
@@ -806,7 +810,7 @@
     {
       "name": "Bayview & Romfield",
       "storeNumber": "23280-204964",
-      "count": 144,
+      "count": 145,
       "type": "standalone"
     },
     {
@@ -818,7 +822,7 @@
     {
       "name": "Yonge & Finch",
       "storeNumber": "4717-102447",
-      "count": 80,
+      "count": 82,
       "type": "standalone"
     },
     {
@@ -836,13 +840,13 @@
     {
       "name": "Yonge St & Hwy 7",
       "storeNumber": "54228-286471",
-      "count": 24,
+      "count": 25,
       "type": "standalone"
     },
     {
       "name": "Yonge & King",
       "storeNumber": "4300-884",
-      "count": 15,
+      "count": 17,
       "type": "standalone"
     },
     {
@@ -910,7 +914,7 @@
       "region": "York Region",
       "lat": 43.83232,
       "lon": -79.40508,
-      "visits": 144
+      "visits": 145
     }
   ],
   "to_visit": [
@@ -2925,23 +2929,22 @@
       ]
     },
     {
-      "date": "2026-10-10",
-      "store": "INDIGO - Hillcrest",
-      "standalone": false,
-      "region": "York Region",
+      "date": "2026-11-19",
+      "store": "Yonge & Finch",
+      "standalone": true,
+      "region": "Toronto",
       "items": [
-        "Rolled Steel-Cut Oatmeal",
-        "Iced Green Tea",
-        "Cinnamon Coffee Cake"
+        "Everything Croissant & Roasted Ham Sandwich",
+        "Starbucks Iced Coffee Blend"
       ]
     },
     {
-      "date": "2026-10-10",
-      "store": "Bayview & Romfield",
+      "date": "2026-11-19",
+      "store": "Union XP Go-West York Concours",
       "standalone": true,
-      "region": "York Region",
+      "region": "Toronto",
       "items": [
-        "Iced Caff\u00e8 Americano"
+        "Iced Green Tea"
       ]
     }
   ],
@@ -4372,7 +4375,7 @@
         "lon": -79.38191,
         "standalone": true,
         "visited": true,
-        "visits": 3,
+        "visits": 5,
         "region": "Toronto"
       },
       {
@@ -4417,7 +4420,7 @@
         "lon": -79.41622,
         "standalone": true,
         "visited": true,
-        "visits": 80,
+        "visits": 82,
         "region": "Toronto"
       },
       {
@@ -4426,7 +4429,7 @@
         "lon": -79.37813,
         "standalone": true,
         "visited": true,
-        "visits": 15,
+        "visits": 17,
         "region": "Toronto"
       },
       {
@@ -4552,7 +4555,7 @@
         "lon": -79.40508,
         "standalone": true,
         "visited": true,
-        "visits": 144,
+        "visits": 145,
         "region": "York Region"
       },
       {
@@ -4651,7 +4654,7 @@
         "lon": -79.43027,
         "standalone": true,
         "visited": true,
-        "visits": 24,
+        "visits": 25,
         "region": "York Region"
       },
       {
@@ -4768,9 +4771,9 @@
     "unit": "mg",
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
-    "drink_count": 1061,
-    "visit_days": 701,
-    "avg_mg_per_visit_day": 164,
+    "drink_count": 1071,
+    "visit_days": 705,
+    "avg_mg_per_visit_day": 165,
     "days": {
       "2022-01-04": 90,
       "2022-02-03": 245,
@@ -5406,6 +5409,10 @@
       "2026-10-06": 195,
       "2026-10-08": 480,
       "2026-10-10": 255,
+      "2026-11-16": 360,
+      "2026-11-17": 240,
+      "2026-11-18": 195,
+      "2026-11-19": 195,
       "2026-11-23": 195,
       "2026-11-24": 165,
       "2026-11-25": 30,
@@ -5678,7 +5685,7 @@
         0,
         0,
         0,
-        0,
+        990,
         435,
         795,
         225,
@@ -5939,7 +5946,7 @@
         0,
         0,
         0,
-        0,
+        4,
         5,
         6,
         2,
@@ -5950,7 +5957,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 204,
+      "visit_days": 208,
       "mg_by_hour": [
         0,
         0,
@@ -5960,16 +5967,16 @@
         225,
         1540,
         635,
-        1645,
-        2940,
+        1810,
+        3315,
         4630,
         1400,
         2945,
         1475,
         2975,
-        2085,
-        3335,
-        3075,
+        2280,
+        3530,
+        3135,
         2445,
         2395,
         1490,
