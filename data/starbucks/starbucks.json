@@ -4,15 +4,15 @@
     "min": "2022-01-04",
     "max": "2026-12-18"
   },
-  "history_count": 559,
-  "receipt_count": 982,
+  "history_count": 560,
+  "receipt_count": 983,
   "stars": {
     "earned": 27104.3,
     "redeemed": 27005.6,
     "policy": "reports-through-coverage-end-then-api-tail",
     "report_coverage_end": "2026-08-23"
   },
-  "visit_count": 982,
+  "visit_count": 983,
   "activity": {
     "unit": "distinct_purchase_orders",
     "timezone": "America/Toronto",
@@ -732,6 +732,7 @@
       "2026-11-05": 3,
       "2026-11-07": 1,
       "2026-11-08": 1,
+      "2026-11-09": 1,
       "2026-11-10": 2,
       "2026-11-12": 1,
       "2026-11-14": 2,
@@ -757,8 +758,8 @@
       "2026-12-17": 1,
       "2026-12-18": 1
     },
-    "total_days_active": 725,
-    "total_events": 982
+    "total_days_active": 726,
+    "total_events": 983
   },
   "standalone": {
     "total": 195,
@@ -4583,6 +4584,15 @@
         "region": "York Region"
       },
       {
+        "name": "Longos Markham",
+        "lat": 43.84978,
+        "lon": -79.35514,
+        "standalone": false,
+        "visited": true,
+        "visits": 1,
+        "region": "York Region"
+      },
+      {
         "name": "Markville Mall - Upper Level",
         "lat": 43.86821,
         "lon": -79.28774,
@@ -4796,7 +4806,7 @@
     "first_day": "2022-01-04",
     "last_day": "2026-12-18",
     "drink_count": 1100,
-    "visit_days": 725,
+    "visit_days": 726,
     "avg_mg_per_visit_day": 164,
     "days": {
       "2022-01-04": 90,
@@ -5986,7 +5996,7 @@
         3,
         4,
         4,
-        4,
+        5,
         5,
         5,
         6,
@@ -5998,7 +6008,7 @@
       "window_days": 365,
       "start": "2025-12-19",
       "end": "2026-12-18",
-      "visit_days": 228,
+      "visit_days": 229,
       "mg_by_hour": [
         0,
         0,

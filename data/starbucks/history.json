@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "activity_timezone": "America/Toronto",
-  "updated_at": "2026-12-18T15:49:23Z",
+  "updated_at": "2026-12-18T16:11:03Z",
   "sources": [
     "api_export",
     "browser_receipt",
@@ -42574,6 +42574,12 @@
     },
     {
       "observation_id": "browser_receipt:65728196",
+      "record_type": "browser_receipt",
+      "source_kind": "browser_receipt",
+      "status": "active"
+    },
+    {
+      "observation_id": "browser_receipt:app20261109",
       "record_type": "browser_receipt",
       "source_kind": "browser_receipt",
       "status": "active"
@@ -86797,7 +86803,7 @@
       "visit_id": "evt_1bb6619192f8f755c78a",
       "status": "active",
       "occurred_at": "2026-10-13T13:45:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-10-13",
       "local_second": "2026-10-13 08:45:00",
@@ -86806,7 +86812,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 16.98,
       "store": {
         "name_raw": "Yonge & Finch",
         "name_key": "yonge and finch",
@@ -86837,13 +86842,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 16.98
     },
     {
       "visit_id": "evt_969925750de347791f31",
       "status": "active",
       "occurred_at": "2026-10-13T23:14:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-10-13",
       "local_second": "2026-10-13 18:14:00",
@@ -86852,7 +86858,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 2.36,
       "store": {
         "name_raw": "Union XP Go-West York Concours",
         "name_key": "union xp go-west york concours",
@@ -86878,13 +86883,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 2.36
     },
     {
       "visit_id": "evt_e36cab857e277c2d9b06",
       "status": "active",
       "occurred_at": "2026-10-14T21:34:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-10-14",
       "local_second": "2026-10-14 16:34:00",
@@ -86893,7 +86899,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 12.66,
       "store": {
         "name_raw": "Bayview & Romfield",
         "name_key": "bayview and romfield",
@@ -86924,13 +86929,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 12.66
     },
     {
       "visit_id": "evt_775a1d067cfdf0fe02ef",
       "status": "active",
       "occurred_at": "2026-10-15T14:21:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-10-15",
       "local_second": "2026-10-15 09:21:00",
@@ -86939,7 +86945,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 16.41,
       "store": {
         "name_raw": "Yonge & Finch",
         "name_key": "yonge and finch",
@@ -86970,13 +86975,14 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 16.41
     },
     {
       "visit_id": "evt_4c28d48f8571fb1b1e15",
       "status": "active",
       "occurred_at": "2026-10-17T22:59:00Z",
-      "occurred_at_precision": "minute",
+      "occurred_at_precision": "second",
       "time_basis": "utc",
       "local_date": "2026-10-17",
       "local_second": "2026-10-17 17:59:00",
@@ -86985,7 +86991,6 @@
       ],
       "currency": "CAD",
       "amount_lines_sum": null,
-      "amount_order_total": 10.96,
       "store": {
         "name_raw": "Bayview & Romfield",
         "name_key": "bayview and romfield",
@@ -87021,7 +87026,8 @@
       "dedupe": {
         "method": "receipt_number",
         "confidence": "exact"
-      }
+      },
+      "amount_order_total": 10.96
     },
     {
       "visit_id": "evt_34cf9aa77ead93ea3d3d",
@@ -87682,6 +87688,47 @@
         "confidence": "exact"
       },
       "amount_order_total": 7.68
+    },
+    {
+      "visit_id": "evt_374182f6d975a6ce7041",
+      "status": "active",
+      "occurred_at": "2026-11-09T16:11:00Z",
+      "occurred_at_precision": "minute",
+      "time_basis": "utc",
+      "local_date": "2026-11-09",
+      "local_second": "2026-11-09 11:11:00",
+      "source_profile_countries": [
+        "CA"
+      ],
+      "currency": "CAD",
+      "amount_lines_sum": null,
+      "amount_order_total": 13.0,
+      "store": {
+        "name_raw": "Longos Markham",
+        "name_key": "longos markham",
+        "catalog_store_number": "73735-106117",
+        "in_gta_catalog": false,
+        "standalone": false,
+        "region": null,
+        "match_method": "unresolved"
+      },
+      "items": [
+        {
+          "name": "In-café purchases",
+          "name_key": "in-café purchases",
+          "quantity": null
+        }
+      ],
+      "source_kinds": [
+        "browser_receipt"
+      ],
+      "source_observation_ids": [
+        "browser_receipt:app20261109"
+      ],
+      "dedupe": {
+        "method": "receipt_number",
+        "confidence": "exact"
+      }
     },
     {
       "visit_id": "evt_9dcf8c178ecebc63cc00",
@@ -114408,16 +114455,6 @@
       "status": "active"
     },
     {
-      "star_id": "evt_5bb64648c12874ebd4d4",
-      "occurred_on": "2026-11-09",
-      "occurred_on_precision": "day",
-      "stars_delta": 22.1,
-      "point_type": "Points",
-      "source_kind": "browser_receipt",
-      "source_observation_id": "browser_event:2026-11-09-1111-longos markham purchase stars (receipt unavailable):stars",
-      "status": "active"
-    },
-    {
       "star_id": "evt_8d9621410e2ef8022efa",
       "occurred_on": "2026-11-14",
       "occurred_on_precision": "day",
@@ -114805,6 +114842,16 @@
       "point_type": "Points",
       "source_kind": "browser_receipt",
       "source_observation_id": "browser_event:2026-10-16-0157-TD bonus stars:stars",
+      "status": "active"
+    },
+    {
+      "star_id": "evt_a9eb543ebc12b91f9407",
+      "occurred_on": "2026-11-09",
+      "occurred_on_precision": "day",
+      "stars_delta": 22.1,
+      "point_type": "Points",
+      "source_kind": "browser_receipt",
+      "source_observation_id": "browser_receipt:app20261109:stars",
       "status": "active"
     }
   ]
