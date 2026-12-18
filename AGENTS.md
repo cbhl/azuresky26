@@ -2,6 +2,10 @@
 
 Read `skills/ask-questions-if-underspecified.md`. Follow `skills/screenshot.md` when doing visual verification.
 
+## Agent-specific notes
+
+- Muse in Michael's assistant environment: see [`agents/muse.md`](agents/muse.md) for machine-specific SSH, deploy, screenshot, and Starbucks-refresh notes that do not apply to other agents.
+
 ## Cursor Cloud specific instructions
 
 This repository is the source for the static personal website **michael-chang.ca**, built with [Zola](https://www.getzola.org/) (a Rust static site generator). There is no backend, database, or package manager — the only dependency is the `zola` binary, and the build output is static HTML/CSS/JS.
