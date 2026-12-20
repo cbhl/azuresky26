@@ -6,6 +6,16 @@ records facts about this machine and Michael's standing instructions to
 Muse that do not apply to other agents. Other agents (e.g. Cursor Cloud)
 should follow `AGENTS.md` only.
 
+## Working rhythm with Michael on this repo
+
+- Commit, push, and deploy each change as it is made — one self-contained
+  change at a time, not batched. (Michael's standing instruction to Muse
+  for this repo.)
+- Flighty imports: show Michael the flight diff and get his OK before
+  committing. Flighty exports have included friends' and family members'
+  flights that are not his (Nov 2026: seven flights in one export), so
+  never commit an import on the export alone.
+
 ## SSH, git pushes, and deploys
 
 - Direct SSH egress from this VM goes through a proxy config in
